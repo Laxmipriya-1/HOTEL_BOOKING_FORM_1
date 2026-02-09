@@ -55,7 +55,7 @@ body {
 }
 
 #help-block{
-  color: #fcfafa;
+  color: var(--white);
   font-size: 2rem;
   font-weight: 500;
 }
