@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crystal Crown</title>
+     <link rel="shortcut icon" href="assets/crown_2.jpg" type="image/x-icons"/>
+    <link rel="stylesheet" href="style.css">
+
+     <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+    />
+
+    <!-- Latest compiled and minified CSS -->
+<!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous"> -->
+
+
+</head>
+<body>
+     <header class="header">
+      <nav>
+     <div class="nav_bar">
+          <div class="logo">
+            <i class="ph ph-crown"></i>
+            <span>Crystal Crown</span>
+          </div>
+
+          <div class="nav_menu_btn" id="menu-btn">
+            <i id="i" class="ph ph-list"></i>
+          </div>
+     </div>
+
+       <ul class="nav_links" id="nav_links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#service">Services</a></li>
+        <li><a href="#explore">Explore</a></li>
+        <li><a href="#contact">Contact</a></li>
+       </ul>
+
+       <button class="btn nav_btn"><a href="index_2.html">Book Now</a></button>
+      </nav>    
+    
+      <div class="section_container header_container" id="home">
+        <p>Your Needs - Our Services</p>
+        <p>Simple - Unique -Friendly</p>
+        <h1>Feels Like Home <span>In Our Hotel</span></h1>
+      </div>
+     </header>
+
+     <section class="section_container booking_container">
+      <form action="index_1.html" class="booking_form">
+        <div class="input_group">
+          <span><i class="fa-solid fa-calendar"></i></span>
+            <div>
+              <label for="check-in">CHECK-IN DATE</label>
+              <input type="date" placeholder="Enter Check-In Date" required>
+              <p style="color: red; font-size: 0.6rem;">Note: Date Shoudn't Before Today</p>
+            </div>
+        </div>
+
+        <div class="input_group">
+          <span><i class="fa-solid fa-calendar"></i></span>
+            <div>
+              <label for="check-out">CHECK-OUT DATE</label>
+              <input type="date" placeholder="Enter Check Out Date" required>
+            </div>
+        </div>
+
+
+
+         <div class="input_group" id="dd">
+            <label for="room-type">ROOM TYPES</label>
+            <span><i class="fa-solid fa-bed"></i></span>
+         <select id="room-type" name="room-type" required>
+            <option value="">Select Room Type</option>
+            <option value="single">Single Room</option>
+            <option value="double">Double Room</option>
+            <option value="deluxe">Deluxe Room</option>
+            <option value="suite">Suite</option>
+            <option value="family">Family Room</option>
+            <option value="presidential">Presidential Suite</option>
+          </select>
+        </div>
+
+
+
+
+        <div class="input_group">
+          <span><i class="fa-solid fa-user"></i></span>
+            <div>
+              <label for="guest">GUEST</label>
+              <input type="text" placeholder="Enter No. Of Guests" required>
+            </div>
+        </div>
+
+        <div class="input_group input_btn">
+          <button class="btn">Check Availability</button>
+        </div>
+      </form>
+     </section>
+
+
+     <section class="section_container about_container" id="about">
+         <div class="about_image">
+          <img src="assets/receptionist_3.png" alt="about" />
+         </div>
+          <div class="about_container">
+            <div class="about_d">
+               <p class="section_subheader">ABOUT US</p>
+               <h2 class="section_header">
+                Where Comfort, Care, and Seamless Booking Come Together..!
+               </h2>
+            
+               <p class="section_description">
+                Welcome to Crystal Crown, where comfort, style, and warm hospitality come together. Located in Bhubaneswar, 
+                our hotel offers thoughtfully designed rooms, modern amenities, and personalized service—creating
+                a relaxing stay for business and leisure travelers alike. We look forward to welcoming you.
+               </p>
+               <div class="about_btn">
+              <button class="btn">Read More</button>
+               </div>
+            </div>
+          </div>
+
+     </section>
+
+     <section class="section_container room_container">
+      <p class="section_subheader">OUR LIVING ROOM</p>
+      <h2 class="section_header">Comfortable, elegant rooms designed for relaxation, convenience, and a truly restful stay.</h2>
+      <div class="room_grid">
+        <div class="room_card">
+          <div class="room_card_image">
+            <img src="assets/room-1.jpg" alt="room">
+            <div class="room_card_icons">
+              <span><i class="fa-solid fa-heart"></i></span>
+              <span><i class="fa-solid fa-paint-roller"></i></span>
+              <span><i class="fa-solid fa-shield"></i></span>
+            </div>
+          </div>
+
+          <div class="room_card_details">
+            <h4>Deluxe Ocean View</h4>
+            <p>Spacious, well-furnished rooms with ocean views, modern amenities, comfortable bedding, high-speed Wi-Fi, climate control, and a relaxing ambiance.</p>
+          </div>
+          <h5>Starting from <span>$299/night</span></h5>
+          <button class="btn" id="btn1"><a href="index_2.html">Book Now</a></button>
+        </div>
+
+        <div class="room_card">
+          <div class="room_card_image">
+            <img src="assets/room-2.jpg" alt="room">
+            <div class="room_card_icons">
+              <span><i class="fa-solid fa-heart"></i></span>
+              <span><i class="fa-solid fa-paint-roller"></i></span>
+              <span><i class="fa-solid fa-shield"></i></span>
+            </div>
+          </div>
+
+          <div class="room_card_details">
+            <h4>Executive Cityscape Room</h4>
+            <p>Executive Cityscape Rooms offer stylish interiors, city views, modern amenities, plush bedding, high-speed Wi-Fi, and a comfortable workspace for business or leisure stays.</p>
+          </div>
+          <h5>Starting from <span>$199/night</span></h5>
+          <button class="btn" id="btn1"><a href="index_2.html">Book Now</a></button>
+        </div>
+
+        <div class="room_card">
+          <div class="room_card_image">
+            <img src="assets/room-3.jpg" alt="room">
+            <div class="room_card_icons">
+              <span><i class="fa-solid fa-heart"></i></span>
+              <span><i class="fa-solid fa-paint-roller"></i></span>
+              <span><i class="fa-solid fa-shield"></i></span>
+            </div>
+          </div>
+
+          <div class="room_card_details">
+            <h4>Family Garden Retreat</h4>
+            <p>Family Garden Retreat offers spacious comfort, garden views, cozy bedding, modern amenities, and a peaceful setting perfect for relaxing family stays.</p>
+          </div>
+          <h5>Starting from <span>$249/night</span></h5>
+          <button class="btn" id="btn1"><a href="index_2.html">Book Now</a></button>
+        </div>
+
+      </div>
+     </section>
+
+     <section class="service" id="service">
+      <div class="section_container service_container">
+        <div class="service_content">
+          <p class="section_subheader">SERVICES</p>
+          <h2 class="section_header">Strive Only For The Best.</h2>
+          <ul class="service_list">
+            <li>
+              <span><i class="fa-solid fa-shield"></i></span>
+              High Security
+            </li>
+             <li>
+              <span><i class="fa-solid fa-stopwatch"></i></span>
+              24/7 Room Services
+            </li>
+             <li>
+              <span><i class="fa-solid fa-headphones"></i></span>
+              Conference Room
+            </li>
+             <li>
+              <span><i class="fa-solid fa-map"></i></span>
+               Tourist Guide Support
+            </li>
+          </ul>
+        </div>
+      </div>
+     </section>
+
+     <section class="section_container banner_container">
+      <div class="banner_container">
+        <div class="banner_card">
+          <h4>45+</h4>
+          <p>Properties Available</p>
+        </div>
+        <div class="banner_card">
+          <h4>550+</h4>
+          <p>Bookings Completed</p>
+        </div>
+        <div class="banner_card">
+          <h4>1000+</h4>
+          <p>Happy Customers</p>
+        </div>
+      </div>
+     </section>
+
+     <section class="explore" id="explore">
+      <p class="section_subheader">EXPLORE</p>
+      <h2 class="section_header">What's New Today.</h2>
+      <div class="explore_bg">
+        <div class="explore_content">
+          <p class="section_description">09 Feb 2026</p>
+          <h4>A New Menu Is Available In Our Hotel.</h4>
+          <button class="btn">Continue</button>
+        </div>
+      </div>
+     </section>
+
+     <footer class="footer" id="contact">
+      <div class="section_container footer_container">
+        <div class="footer_col">
+          <div class="logo" id="logo2">
+            <a href="#home" id="logo1"><img src="assets/crown_2.jpg" alt="logo" height="25px" width="25px"></a>
+            <span>Crystal Crown</span>
+          </div>
+
+          <p class="section_description">
+            Hotel Crystal Crown offers elegant rooms, warm hospitality, and modern amenities in a convenient location. Guests enjoy comfortable bedding, attentive service, delicious dining options, and easy access to business districts and attractions. Ideal for business and leisure travelers seeking comfort, value, and a relaxing stay experience with memorable personalized touches.
+          </p>
+          <button class="btn" id="btn1"><a href="index_2.html">Book Now</a></button>
+        </div>
+        <div class="footer_col">
+          <h4>QUICK LINKS</h4>
+          <ul class="footer_links">
+            <li><a href="#">Browse Destinations</a></li>
+            <li><a href="#">Special Offers & Packages</a></li>
+            <li><a href="#">Room Types & Amenities</a></li>
+            <li><a href="#">Customer Reviews & Ratings</a></li>
+            <li><a href="#">Travel Tips & Guides</a></li>
+          </ul>
+        </div>
+
+        <div class="footer_col">
+          <h4>OUR SERVICES</h4>
+          <ul class="footer_links">
+            <li><a href="#">Concierge Assistance</a></li>
+            <li><a href="#">Flexible Booking OPtions</a></li>
+            <li><a href="#">Airport Transfers</a></li>
+            <li><a href="#">Wellness & Recreation</a></li>
+          </ul>
+        </div>
+
+        <div class="footer_col">
+          <h4>CONTACT US</h4>
+          <div class="footer_links">
+            <li><a href="#">crystalcrown@gmail.com</a></li>
+            <p id="sp">(You Can Do Your Special Request On Above Mail Id.)</p>
+
+            <div class="footer_socials">
+              <a href="#"><img src="assets/facebook.png" alt="facebook"></a>
+              <a href="#"><img src="assets/twitter.png" alt="twitter"></a>
+              <a href="#"><img src="assets/youtube.png" alt="youtube"></a>
+              <a href="#"><img src="assets/instagram.png" alt="instagram"></a>
+            </div>
+          </div>
+        </div>
+         <div class="footer_bar">
+            <p>Copyright 2026 Hotel Crystal Crown. All rights reserved.</p>
+         </div>
+      </div>
+     </footer>
+
+   <script src="https://kit.fontawesome.com/a7b9bb3dc8.js" crossorigin="anonymous"></script>
+   <script src="https://unpkg.com/scrollreveal"></script>
+   <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.min.js" integrity="sha512-nKXmKvJyiGQy343jatQlzDprflyB5c+tKCzGP3Uq67v+lmzfnZUi/ZT+fc6ITZfSC5HhaBKUIvr/nTLCV+7F+Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+   <script src="https://cdn.jsdelivr.net" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script> -->
+   <script src="script.js" defer></script>
+</body>
+</html>
